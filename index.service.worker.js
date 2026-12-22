@@ -1,5 +1,5 @@
 const cachePrefix = '100-tower:' + self.registration.scope + ':';
-const cacheName = cachePrefix + '737268d411a8dcb66379';
+const cacheName = cachePrefix + 'f4086202304db0780375';
 const files = ["index.html", "index.js", "index.wasm", "index.pck", "index.png", "index.audio.worklet.js", "index.audio.position.worklet.js", "index.manifest.json", "licenses/Godot-and-components.txt", "licenses/NotoSansThai-LICENSE.txt", "index.144x144.png", "index.180x180.png", "index.512x512.png"];
 const assets = new Set(files.map(file => new URL(file, self.registration.scope).href));
 const entry = new URL('index.html', self.registration.scope).href;

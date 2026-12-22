@@ -14,6 +14,7 @@ button { cursor: pointer; }
 .play, .action { display: inline-flex; align-items: center; gap: 9px; justify-content: center; min-height: 44px; padding: 9px 17px; font-weight: 650; text-decoration: none; }
 .play { background: #8c342c; border-color: #dbb77c; color: #fff3df; }
 .play span[aria-hidden] { font-size: .72em; }
+.creator-nav { display: inline-block; padding: 10px; margin-left: 5px; color: #fff0cb; text-underline-offset: 4px; text-shadow: 0 1px 5px #090d17; }
 .action { background: #242c3c; }
 .action small { color: #e3d5c0; font-size: .76em; font-weight: 450; }
 .body { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); padding: clamp(20px, 4vw, 42px); gap: clamp(24px, 5vw, 56px); }
@@ -27,6 +28,14 @@ p { line-height: 1.65; color: #d8d8df; }
 .qr img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
 .share p { margin: 10px 0; }
 .share small { display: block; color: #c7c6d0; line-height: 1.55; }
+.creator { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(130px, 200px) 1fr; align-items: center; gap: clamp(20px, 4vw, 38px); border-top: 1px solid #63513e; padding-top: 30px; scroll-margin: 20px; }
+.portrait { width: 100%; height: auto; display: block; border: 1px solid #ac865a; padding: 3px; background: #101420; }
+.creator-role { margin: 0 0 3px; color: #d9bb86; }
+.creator h2 { font: 500 clamp(1.8rem, 4vw, 2.6rem)/1.15 Georgia, serif; margin: 0; }
+.bio { margin: 12px 0 17px; max-width: 56ch; }
+.support-note { margin: 0 0 10px; color: #e1c99f; font-size: .92rem; }
+.support { background: #493426; }
+.recipient { display: block; margin-top: 7px; color: #c7c6d0; overflow-wrap: anywhere; }
 .download { display: inline-block; margin: 16px 0 4px; color: #f4d59f; text-underline-offset: 3px; }
 #status:not(:empty) { display: block; margin-top: 8px; color: #c9e7c4; }
 textarea { width: 100%; margin-top: 10px; font: inherit; padding: 8px; }
@@ -37,4 +46,6 @@ a:hover, button:hover { filter: brightness(1.15); }
   .hero { background-position: 65% 55%; }
   .body { grid-template-columns: 1fr; }
   .share { border-left: 0; border-top: 1px solid #45404a; padding: 20px 0 0; }
+  .creator { grid-template-columns: 1fr; gap: 14px; padding-top: 20px; }
+  .portrait { width: min(185px, 65%); }
 }

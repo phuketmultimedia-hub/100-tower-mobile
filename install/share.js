@@ -21,7 +21,9 @@ function setLanguage(language) {
 
 languageButton.hidden = false;
 copyButton.hidden = false;
-setLanguage(navigator.language.toLowerCase().startsWith('th') ? 'th' : 'en');
+const requestedLanguage = new URLSearchParams(location.search).get('lang');
+const deviceLanguage = navigator.language.toLowerCase().startsWith('th') ? 'th' : 'en';
+setLanguage(['th', 'en'].includes(requestedLanguage) ? requestedLanguage : deviceLanguage);
 languageButton.addEventListener('click', () => setLanguage(document.documentElement.lang === 'th' ? 'en' : 'th'));
 copyButton.addEventListener('click', async () => {
   const lang = document.documentElement.lang;
